@@ -1,0 +1,3 @@
+/Users/anahy/Documents/hwk2/cmake-build-debug/CMakeFiles/hwk2.dir
+/Users/anahy/Documents/hwk2/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/anahy/Documents/hwk2/cmake-build-debug/CMakeFiles/rebuild_cache.dir
